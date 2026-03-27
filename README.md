@@ -1,6 +1,5 @@
 ## 👋 Hi, I'm Scarlett
 
-Primary Educator | Digital Learning  
-Software Developer in Training  
-
+💻Software Developer in Training  
+👨‍🏫Primary Educator | Digital Learning  
 🎯 Interested in EdTech, edutainment, graphic design, and visual arts
